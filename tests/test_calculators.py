@@ -10,6 +10,7 @@ def test_calculate_subtotal_multiplies_price_by_quantity():
     quantity = 3
 
     # Act
+    
     subtotal = calculate_subtotal(unit_price, quantity)
 
     # Assert
